@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T15:11:47Z",
+  "_captured_run_id": "r_2d4b32ee9ef149819d26688bbfc127d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote atx.listings_imputed2 (29 rows, 25 columns).",
+    "NOTE: PROC TTEST data=atx.listings_imputed",
+    "NOTE: Wrote accom_means (7 rows, 6 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

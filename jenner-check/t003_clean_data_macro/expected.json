@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T15:11:47Z",
+  "_captured_run_id": "r_2e0d3d6595da490bb59acd05da4ae60c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote atx.listings_final (29 rows, 37 columns).",
+    "NOTE: Cleaning complete for dataset=atx.listings_imputed2, output saved as=atx.listings_final",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

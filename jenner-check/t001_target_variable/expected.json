@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T15:11:47Z",
+  "_captured_run_id": "r_10a3869459b042028daa9b9527034e81",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote atx.listings (30 rows, 24 columns).",
+    "NOTE: Wrote atx.listings_clean (29 rows, 25 columns).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

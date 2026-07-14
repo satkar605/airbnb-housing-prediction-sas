@@ -1,0 +1,86 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ATX uses 1 concatenated paths.
+NOTE: DATA atx.listings
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote atx.listings (30 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA atx.listings_clean
+
+
+NOTE: Read 29 rows from atx.listings.
+NOTE: Wrote atx.listings_clean (29 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset accom_means has 7 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=atx.listings_clean
+
+NOTE: Read 29 rows from atx.listings_clean.
+NOTE: Wrote atx.listings_clean (29 rows, 25 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=accom_means
+
+NOTE: Read 7 rows from accom_means.
+NOTE: Wrote accom_means (7 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA atx.listings_imputed
+
+NOTE: Stream 1 processed 29 rows, max BY-group size: 10 (O(1) memory verified)
+NOTE: Stream 2 processed 7 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote atx.listings_imputed (29 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset price_ref has 2 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MEAN_LOG_FALSE = 4.329608149
+NOTE: Macro variable MEAN_LOG_TRUE = 5.0926866477
+NOTE: PROC SQL statement used.
+NOTE: DATA atx.listings_imputed2
+
+
+NOTE: Read 29 rows from atx.listings_imputed.
+NOTE: Wrote atx.listings_imputed2 (29 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA atx.listings_final
+
+
+NOTE: Read 29 rows from atx.listings_imputed2.
+NOTE: Wrote atx.listings_final (29 rows, 37 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Cleaning complete for dataset=atx.listings_imputed2, output saved as=atx.listings_final
+NOTE: PROC STDIZE data=atx.listings_final
+
+NOTE: PROC STDIZE: Wrote 29 rows to atx.listings_std
+NOTE: Option TITLE changed to Correlation Matrix – Standardized Predictors (atx.listings_std).
+NOTE: PROC CORR data=atx.listings_std
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: Option TITLE changed to VIF — Standardized Predictors (atx.listings_std).
+NOTE: PROC REG data=atx.listings_std
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.

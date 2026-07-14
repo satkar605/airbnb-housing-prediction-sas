@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_train_test_split",
+  "source_file": "07-data-splitting.sas",
+  "source_blob_sha": "5272e897aecaaee1cbe46c4ec970784c17862d88",
+  "source_commit": "b73d4377b1ef778d524eb821d1fd088b3a6f22a0",
+  "notes": "Upstream 07 verbatim: PROC SURVEYSELECT (SRS, 20% sample, seed 42) then a multi-output DATA step splitting into train/test, with PROC CONTENTS on train. Autoexec builds atx.listings_final via the upstream 02+03+04 chain over the synthetic sample."
+}
