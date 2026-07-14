@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_correlation_vif",
+  "source_file": "06-correlation-vif.sas",
+  "source_blob_sha": "545f74c2d5b6d989630149cc9756743e2080d1c9",
+  "source_commit": "b73d4377b1ef778d524eb821d1fd088b3a6f22a0",
+  "notes": "Upstream 06 verbatim: PROC CORR (Pearson) on standardized predictors and PROC REG with VIF/TOL on price_log. Autoexec builds atx.listings_std via the upstream 02+03+04 chain plus the %let numvar list and PROC STDIZE from upstream 05, over the synthetic sample."
+}

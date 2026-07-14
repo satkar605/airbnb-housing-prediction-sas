@@ -1,0 +1,170 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 29    Sum Weights                       29
+Mean                      145.724138    Sum Observations         4226.000000
+Std Deviation              87.253693    Variance                 7613.206897
+Skewness                    0.674234    Kurtosis                   -0.892327
+Uncorrected SS         829000.000000    Corrected SS           213169.793103
+Coeff Variation            59.875937    Std Error Mean             16.202604
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      145.724138  Std Deviation    87.253693
+Median    115.000000  Variance       7613.206897
+Mode               .  Range           275.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       45.000000
+1%           45.000000
+5%           52.000000
+10%          55.000000
+25% Q1       72.000000
+50% Median  115.000000
+75% Q3      210.000000
+90%         290.000000
+95%         310.000000
+99%         320.000000
+100% Max    320.000000
+
+          Extreme Observations           
+
+Lowest               Highest             
+--------  ---------  --------  ----------
+Value     45.000000  Value     260.000000
+Value     52.000000  Value     275.000000
+Value     55.000000  Value     290.000000
+Value     58.000000  Value     310.000000
+Value     60.000000  Value     320.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         8.993871486  0.000000001
+Sign                     14.5  0.000000004
+Signed Rank               435  0.000002566
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 29    Sum Weights                       29
+Mean                      145.724138    Sum Observations         4226.000000
+Std Deviation              87.253693    Variance                 7613.206897
+Skewness                    0.674234    Kurtosis                   -0.892327
+Uncorrected SS         829000.000000    Corrected SS           213169.793103
+Coeff Variation            59.875937    Std Error Mean             16.202604
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      145.724138  Std Deviation    87.253693
+Median    115.000000  Variance       7613.206897
+Mode               .  Range           275.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       45.000000
+1%           45.000000
+5%           52.000000
+10%          55.000000
+25% Q1       72.000000
+50% Median  115.000000
+75% Q3      210.000000
+90%         290.000000
+95%         310.000000
+99%         320.000000
+100% Max    320.000000
+
+          Extreme Observations           
+
+Lowest               Highest             
+--------  ---------  --------  ----------
+Value     45.000000  Value     260.000000
+Value     52.000000  Value     275.000000
+Value     55.000000  Value     290.000000
+Value     58.000000  Value     310.000000
+Value     60.000000  Value     320.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         8.993871486  0.000000001
+Sign                     14.5  0.000000004
+Signed Rank               435  0.000002566
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  price_log
+
+                                                        Moments
+
+N                                 29    Sum Weights                       29
+Mean                        4.803243    Sum Observations          139.294049
+Std Deviation               0.615074    Variance                    0.378317
+Skewness                    0.090844    Kurtosis                   -1.370310
+Uncorrected SS            679.656041    Corrected SS               10.592862
+Coeff Variation            12.805398    Std Error Mean              0.114216
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      4.803243  Std Deviation  0.615074
+Median    4.744932  Variance       0.378317
+Mode             .  Range          1.961659
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      3.806662
+1%          3.806662
+5%          3.951244
+10%         4.007333
+25% Q1      4.276666
+50% Median  4.744932
+75% Q3      5.347108
+90%         5.669881
+95%         5.736572
+99%         5.768321
+100% Max    5.768321
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     3.806662  Value     5.560682
+Value     3.951244  Value     5.616771
+Value     4.007333  Value     5.669881
+Value     4.060443  Value     5.736572
+Value     4.094345  Value     5.768321
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         42.053864831         0
+Sign                     14.5  0.000000004
+Signed Rank               435  0.000002566

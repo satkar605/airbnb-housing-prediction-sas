@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-14T15:11:47Z",
+  "_captured_run_id": "r_cd9e752fba59443d953969d23c87d9ef",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CORR data=atx.listings_std",
+    "NOTE: PROC REG data=atx.listings_std",
+    "NOTE: PROC STDIZE: Wrote 29 rows to atx.listings_std"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

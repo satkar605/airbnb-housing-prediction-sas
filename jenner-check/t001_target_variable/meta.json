@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_target_variable",
+  "source_file": "02-exploring-target-variable.sas",
+  "source_blob_sha": "1bb340e69e4603661e73d7064cadece00b7fccb3",
+  "source_commit": "b73d4377b1ef778d524eb821d1fd088b3a6f22a0",
+  "notes": "Upstream 02 verbatim: PROC UNIVARIATE on price then log(price) after outlier trim. Autoexec ships a 30-row synthetic atx.listings (pipe-delimited datalines) matching the column shapes the script reads."
+}

@@ -1,0 +1,58 @@
+                           Class Distribution for Categorical Variables in atx.listings_final
+
+                                                   The FREQ Procedure
+
+beds_cat     Frequency
+-----------------------
+0–1 Bed             12
+2 Beds              10
+3 Beds               4
+4+ Beds              3
+
+bedrooms_cat    Frequency
+--------------------------
+0–1 Bedroo             15
+2 Bedrooms              9
+3 Bedrooms              4
+4+ Bedrooms             1
+
+bathrooms_cat         Frequency
+--------------------------------
+Multiple Bathrooms           10
+Single Bathroom              19
+
+Property_CAT       Frequency
+-----------------------------
+Non-Residential            9
+Residential               20
+
+Room_CAT           Frequency
+-----------------------------
+Entire home/apt           20
+Non-entire                 9
+
+region3         Frequency
+--------------------------
+Central Core           13
+North/West              5
+South/East             11
+
+instant_bookable    Frequency
+------------------------------
+f                          14
+t                          15
+
+host_is_superhost    Frequency
+-------------------------------
+f                           11
+t                           18
+
+host_has_profile_pic    Frequency
+----------------------------------
+f                               4
+t                              25
+
+host_identity_verified    Frequency
+------------------------------------
+f                                 3
+t                                26

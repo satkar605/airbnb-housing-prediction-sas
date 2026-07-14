@@ -1,0 +1,60 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       atx.listings_final
+Number of Obs Read   29
+Sample Size          29
+Sampling Weight      1.0000
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.train
+Observations:  23
+Variables:     38
+
+Variables (in alphabetical order):
+
+  #  Variable                   Type    Len  Format     Label
+---  -------------------------  ----  -----  ---------  -----
+  1  ACCOMMODATES                Num      8             
+  2  AVAILABILITY_30             Num      8             
+  3  AVAILABILITY_365            Num      8             
+  4  AVAILABILITY_60             Num      8             
+  5  AVAILABILITY_90             Num      8             
+  6  AVAILABILITY_EOY            Num      8             
+  7  BATHROOMS                   Num      8             
+  8  BATHROOMS_CAT              Char    200             
+  9  BATH_PER_ACCOM              Num      8             
+ 10  BEDROOMS                    Num      8             
+ 11  BEDROOMS_CAT               Char    200             
+ 12  BEDS                        Num      8             
+ 13  BEDS_CAT                   Char    200             
+ 14  BEDS_PER_ACCOM              Num      8             
+ 15  ESTIMATED_OCCUPANCY_L365D   Num      8             
+ 16  ESTIMATED_REVENUE_L365D     Num      8             
+ 17  HAS_AVAILABILITY           Char    200             
+ 18  HAS_AVAILABILITY_IND        Num      8             
+ 19  HOST_COUNT_CAT             Char    200             
+ 20  HOST_HAS_PROFILE_PIC       Char    200             
+ 21  HOST_IDENTITY_VERIFIED     Char    200             
+ 22  HOST_ID_VERIFIED_IND        Num      8             
+ 23  HOST_IS_SUPERHOST          Char    200             
+ 24  HOST_PROFILE_PIC_IND        Num      8             
+ 25  HOST_SUPERHOST_IND          Num      8             
+ 26  INSTANT_BOOKABLE           Char    200             
+ 27  INSTANT_BOOKABLE_IND        Num      8             
+ 28  MAXIMUM_NIGHTS              Num      8             
+ 29  MINIMUM_NIGHTS              Num      8             
+ 30  NEIGHBOURHOOD_CLEANSED      Num      8             
+ 31  PRICE                       Num      8             
+ 32  PRICE_LOG                   Num      8  BEST12.16  
+ 33  PROPERTY_CAT               Char    200             
+ 34  PROPERTY_TYPE              Char    200             
+ 35  REGION3                    Char    200             
+ 36  ROOM_CAT                   Char    200             
+ 37  ROOM_TYPE                  Char    200             
+ 38  SamplingWeight              Num      8             
+
+-------------------------------------------------------------------------------

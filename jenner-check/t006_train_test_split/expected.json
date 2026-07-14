@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T15:11:47Z",
+  "_captured_run_id": "r_a6f59484fb754161bd294909ea8a04b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SURVEYSELECT data=atx.listings_final",
+    "NOTE: Wrote train (23 rows, 38 columns).",
+    "NOTE: Wrote test (6 rows, 38 columns).",
+    "NOTE: Multi-output DATA step splits stream into: train test"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
